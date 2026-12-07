@@ -6,6 +6,8 @@ permalink: /cv/
 
 # Tyler Farrington Yen
 
+[Download my résumé (PDF)]({{ '/assets/CV.pdf' | relative_url }})
+
 ## Education
 
 **Cornell University** · Undergraduate engineering student
