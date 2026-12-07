@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm a Cornell Engineering student interested in mechanical design, CAD, and thermal systems. My MAE 2210 project explores how switching refrigerants affects automotive compressor sizing and efficiency at a fixed cooling load.
